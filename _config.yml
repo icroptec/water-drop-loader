@@ -1,7 +1,0 @@
-title: "water-drop-loader"
-theme: jekyll-theme-primer
-defaults:
-  - scope:
-      path: ""
-    values:
-      layout: "default"
